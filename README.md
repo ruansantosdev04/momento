@@ -3,8 +3,6 @@
 
 # Momento (MongoDB) — Descrições
 
-## 1. README (pronto para colar no repositório)
-
 ```markdown
 # Momento — Exercícios de MongoDB
 
@@ -46,8 +44,6 @@ Depois é só rodar as queries do arquivo `respostas_momento.md` na ordem. Os n�
 
 ---
 
-## 2. Descrição para portfólio
-
 **Momento — Consultas e agregações em MongoDB**
 
 Resolvi uma atividade de 10 níveis sobre uma base MongoDB que simula uma empresa (funcionários, departamentos, cargos, escritórios, produtos e vendas). O trabalho cobre o ciclo completo: inserções que respeitam um schema com validação estrita, consultas com filtros em arrays embutidos, atualizações em massa com pipeline e relatórios com o Aggregation Pipeline (`$lookup`, `$group`, `$unwind`, `$map`, `$setWindowFields`). Também comparei formas diferentes de escrever a mesma consulta, criei índices e documentei inconsistências do enunciado, como referências órfãs depois de um `deleteMany`, já que o MongoDB não tem chave estrangeira.
@@ -55,8 +51,6 @@ Resolvi uma atividade de 10 níveis sobre uma base MongoDB que simula uma empres
 **Stack:** MongoDB · mongosh · Aggregation Pipeline · JSON Schema
 
 ---
-
-## 3. Post curto para LinkedIn
 
 Concluí uma atividade bem completa de MongoDB! 🍃
 
@@ -76,13 +70,9 @@ Código no GitHub: github.com/ruansantosdev04/momento
 
 ---
 
-## 4. Uma linha (currículo / bio do repositório)
-
 Respostas comentadas de 10 níveis de exercícios em MongoDB: CRUD, validação de schema, Aggregation Pipeline e índices.
 
 ---
-
-## 5. Descrição com tom pessoal
 
 Esse repositório tem as minhas respostas da atividade de MongoDB que o professor Gabriel passou. A base se chama `momento` e simula uma empresa inteira: funcionários, departamentos, cargos, escritórios espalhados por vários países, os suprimentos de cada escritório, produtos e as vendas de cada funcionário.
 
