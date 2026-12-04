@@ -1,8 +1,6 @@
 <img width="3600" height="1866" alt="capa (2)" src="https://github.com/user-attachments/assets/82eb96e2-2d9c-4e63-8bc9-4660dfb802eb" />
 <img width="2800" height="1704" alt="modelo-de-dados" src="https://github.com/user-attachments/assets/165b14e6-f01c-4dc9-9c97-d36c70c61ed8" />
 
-# Momento (MongoDB) — Descrições
-
 ```markdown
 # Momento — Exercícios de MongoDB
 
