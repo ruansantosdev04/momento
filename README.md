@@ -1,18 +1,14 @@
-<img width="3600" height="1866" alt="capa (2)" src="https://github.com/user-attachments/assets/82eb96e2-2d9c-4e63-8bc9-4660dfb802eb" />
-<img width="2800" height="1704" alt="modelo-de-dados" src="https://github.com/user-attachments/assets/165b14e6-f01c-4dc9-9c97-d36c70c61ed8" />
-
-```markdown
 # Momento — Exercícios de MongoDB
 
 Respostas comentadas da atividade de MongoDB do professor Gabriel. A base `momento` simula uma empresa com funcionários, departamentos, cargos, escritórios em vários países, produtos e vendas. Os exercícios vão de consultas simples até relatórios executivos completos com o Aggregation Pipeline.
 
-![Capa](./docs/capa.png)
+![Capa](https://github.com/user-attachments/assets/82eb96e2-2d9c-4e63-8bc9-4660dfb802eb)
 
 ## 🗂️ Modelo de dados
 
 7 coleções com validação de schema estrita, IDs inteiros, valores em `Decimal128` e datas em `ISODate`. Suprimentos (dentro de escritórios) e dependentes (dentro de funcionários) ficam embutidos nos documentos. As outras relações são feitas por referência e resolvidas com `$lookup`.
 
-![Modelo de dados](./docs/modelo-de-dados.png)
+![Modelo de dados](https://github.com/user-attachments/assets/165b14e6-f01c-4dc9-9c97-d36c70c61ed8)
 
 ## 📚 Conteúdo
 
@@ -38,39 +34,8 @@ No `mongosh`, com a base `momento` carregada:
     use momento
 
 Depois é só rodar as queries do arquivo `respostas_momento.md` na ordem. Os níveis 6 e 10 alteram a base, e os resultados dos níveis seguintes já consideram essas mudanças.
-```
 
----
-
-**Momento — Consultas e agregações em MongoDB**
-
-Resolvi uma atividade de 10 níveis sobre uma base MongoDB que simula uma empresa (funcionários, departamentos, cargos, escritórios, produtos e vendas). O trabalho cobre o ciclo completo: inserções que respeitam um schema com validação estrita, consultas com filtros em arrays embutidos, atualizações em massa com pipeline e relatórios com o Aggregation Pipeline (`$lookup`, `$group`, `$unwind`, `$map`, `$setWindowFields`). Também comparei formas diferentes de escrever a mesma consulta, criei índices e documentei inconsistências do enunciado, como referências órfãs depois de um `deleteMany`, já que o MongoDB não tem chave estrangeira.
-
-**Stack:** MongoDB · mongosh · Aggregation Pipeline · JSON Schema
-
----
-
-Concluí uma atividade bem completa de MongoDB! 🍃
-
-Foram 10 níveis de exercícios em cima de uma base que simula uma empresa: funcionários, departamentos, escritórios em vários países, produtos e vendas.
-
-✅ Inserções respeitando validação de schema
-✅ Consultas em arrays e documentos embutidos
-✅ Atualizações em massa e remoções com conferência antes
-✅ Relatórios com Aggregation Pipeline: $lookup, $group, $unwind, $setWindowFields
-✅ Índices e comparação entre formas de escrever a mesma query
-
-O que mais me marcou foi pensar como banco NoSQL: decidir o que fica embutido e o que vira referência, e lembrar que, sem chave estrangeira, quem cuida da integridade é você.
-
-Código no GitHub: github.com/ruansantosdev04/momento
-
-#MongoDB #NoSQL #BancoDeDados #Backend #Estudos
-
----
-
-Respostas comentadas de 10 níveis de exercícios em MongoDB: CRUD, validação de schema, Aggregation Pipeline e índices.
-
----
+## 💬 Sobre o projeto
 
 Esse repositório tem as minhas respostas da atividade de MongoDB que o professor Gabriel passou. A base se chama `momento` e simula uma empresa inteira: funcionários, departamentos, cargos, escritórios espalhados por vários países, os suprimentos de cada escritório, produtos e as vendas de cada funcionário.
 
